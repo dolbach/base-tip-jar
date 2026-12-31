@@ -1,0 +1,14 @@
+node_modules/
+dist/
+out/
+cache/
+broadcast/
+coverage/
+lib/
+.env
+.env.*
+!.env.example
+*.local
+*.tsbuildinfo
+.vercel/
+.DS_Store
