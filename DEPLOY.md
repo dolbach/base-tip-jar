@@ -39,7 +39,31 @@ Under **Deployed Contracts**, find the new **TipJar** entry and click the **copy
 
 This new address is different from the USDC address you pasted in step 2. You can check it by pasting it into [Base Sepolia Basescan](https://sepolia.basescan.org/).
 
-## 4. Publish the website with Vercel
+## 4. Publish the website
+
+The live website for this project is hosted on **Netlify**: [shiny-snickerdoodle-0a833a.netlify.app](https://shiny-snickerdoodle-0a833a.netlify.app). Vercel is described below as an alternative.
+
+### Netlify (used by this project)
+
+1. Go to [Netlify](https://app.netlify.com/signup) and choose **Sign up with GitHub**.
+2. Choose **Add new project** (or **Add new site**), then **Import an existing project**, then **GitHub**. Select `dolbach/base-tip-jar`, or your own copy of this repository. If it is not listed, choose **Configure Netlify on GitHub** and allow access to that repository only.
+3. Use these build settings:
+   - **Build command:** `npm run build`
+   - **Publish directory:** `dist`
+
+   Leave the base directory as the root of the repository.
+4. Choose **Add environment variables** and add these two settings:
+
+   | Name | Value |
+   | --- | --- |
+   | `VITE_TIPJAR_ADDRESS` | The **TipJar contract address** you copied in step 3 |
+   | `VITE_CHAIN` | `baseSepolia` |
+
+   Enter the values without spaces or quotation marks. These are public settings, so you do not need to mark them as secret.
+5. Click **Deploy**. When Netlify finishes, open the website link it provides (ending in `.netlify.app`). The page should show **Base Sepolia** and a test-network banner.
+6. If you change an environment variable later, change it in the Netlify project's environment variable settings and deploy the site again. New values only take effect after a new build.
+
+### Alternative: Vercel
 
 1. Go to [Vercel](https://vercel.com/) and sign in with GitHub. For personal use, the free Hobby plan is suitable.
 2. Choose **Add New → Project**, then **Import** the repository `dolbach/base-tip-jar`. If it is not listed, allow Vercel to access that repository on GitHub.
@@ -64,7 +88,9 @@ This new address is different from the USDC address you pasted in step 2. You ca
 
 If you tip yourself, the wallet sends the test funds back to you and still pays a small test network fee. The message will still appear on the wall.
 
-## 6. Move to Base mainnet later
+## 6. Optional: move to Base mainnet later (not used by this project)
+
+**This section is optional reference information and is not used by this project.** This project is a testnet-only educational demo and remains on Base Sepolia. The contract has not been independently audited.
 
 Base mainnet uses **real money**. Only do this when you are ready. Tips are permanent and cannot be reversed by the website.
 
@@ -76,15 +102,15 @@ Base mainnet uses **real money**. Only do this when you are ready. Tips are perm
    ```
 
 3. Copy the **new** TipJar contract address.
-4. In your Vercel project, open **Settings → Environment Variables**. Update both values for **Production**:
+4. Open your hosting project's environment variable settings. On Netlify, these are in the project's configuration. On Vercel, open **Settings → Environment Variables**. Update both values for **Production**:
    - `VITE_TIPJAR_ADDRESS`: your new mainnet TipJar address.
    - `VITE_CHAIN`: `base`.
-5. Save, then open **Deployments**, open the menu for the latest deployment, and choose **Redeploy**. Changing environment variables only takes effect after a new deployment.
+5. Save and start a new deployment. On Netlify, open **Deploys** and trigger a new deploy. On Vercel, open **Deployments**, open the menu for the latest deployment, and choose **Redeploy**. Changing environment variables only takes effect after a new deployment.
 6. Open the website and check that it shows **Base**. The mainnet tip wall starts empty; test tips remain on Base Sepolia.
 
 ## Quick fixes
 
-- **The page says the tip jar is not set up or cannot read the contract:** check that `VITE_TIPJAR_ADDRESS` is your TipJar address, not the USDC address, and that `VITE_CHAIN` matches the deployment network. Redeploy in Vercel.
+- **The page says the tip jar is not set up or cannot read the contract:** check that `VITE_TIPJAR_ADDRESS` is your TipJar address, not the USDC address, and that `VITE_CHAIN` matches the deployment network. Redeploy the website on Netlify (or Vercel if you use it).
 - **Not enough funds:** check that your wallet has ETH on the same network as the website.
 - **USDC approval succeeded but the tip did not:** try sending the same USDC amount again. If the previous approval is still sufficient, the page skips the approval step.
 - **No wallet on a phone:** open the website inside your wallet app's built-in browser.
