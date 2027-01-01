@@ -7,13 +7,15 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "test": "forge test"
+    "test": "forge test",
+    "test:attribution": "node scripts/test-attribution.mjs"
   },
   "dependencies": {
     "@tanstack/react-query": "5.109.0",
+    "ox": "0.16.9",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "viem": "^2.38.0",
+    "viem": "^2.45.0",
     "wagmi": "^2.19.0"
   },
   "devDependencies": {

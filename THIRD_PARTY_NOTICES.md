@@ -9,6 +9,7 @@ Versions below are the resolved versions in [package-lock.json](package-lock.jso
 | Package | Version | License | Project |
 | --- | --- | --- | --- |
 | [@tanstack/react-query](https://www.npmjs.com/package/@tanstack/react-query/v/5.109.0) | 5.109.0 | MIT | [Source / homepage](https://github.com/TanStack/query) |
+| [ox](https://www.npmjs.com/package/ox/v/0.16.9) | 0.16.9 | MIT | [Source / homepage](https://github.com/wevm/ox) |
 | [react](https://www.npmjs.com/package/react/v/19.3.1) | 19.3.1 | MIT | [Source / homepage](https://github.com/react/react) |
 | [react-dom](https://www.npmjs.com/package/react-dom/v/19.3.1) | 19.3.1 | MIT | [Source / homepage](https://github.com/react/react) |
 | [viem](https://www.npmjs.com/package/viem/v/2.58.18) | 2.58.18 | MIT | [Source / homepage](https://github.com/wevm/viem) |
@@ -42,6 +43,8 @@ These external tools and services are used to build, deploy, host, or inspect th
 | Tool or service | Use | License or terms |
 | --- | --- | --- |
 | [Base](https://www.base.org/) (Base Sepolia) | Test network | Public blockchain network; third-party services on it have their own terms |
+| [Base Builder Codes](https://docs.base.org/base-chain/builder-codes/builder-codes) | Transaction attribution | Base service; see the Builder Codes documentation |
+| [ERC-8021](https://eip.tools/eip/8021) | Calldata suffix standard | Public Ethereum standard |
 | [Solidity](https://github.com/argotorg/solidity) | Smart contract language and compiler | GPL-3.0 compiler; the compiler is not included in this repository |
 | [Foundry](https://github.com/foundry-rs/foundry) | Contract compilation and tests | Apache-2.0 or MIT |
 | [Remix IDE](https://github.com/remix-project-org/remix-project) | Contract deployment | Apache-2.0 |
@@ -578,7 +581,6 @@ The lockfile contains these additional package versions, including development a
 | [once](https://www.npmjs.com/package/once/v/1.4.0) | 1.4.0 | ISC | [Source / homepage](https://github.com/isaacs/once) |
 | [openapi-fetch](https://www.npmjs.com/package/openapi-fetch/v/0.13.8) | 0.13.8 | MIT | [Source / homepage](https://github.com/openapi-ts/openapi-typescript) |
 | [openapi-typescript-helpers](https://www.npmjs.com/package/openapi-typescript-helpers/v/0.0.15) | 0.0.15 | MIT | [Source / homepage](https://github.com/openapi-ts/openapi-typescript) |
-| [ox](https://www.npmjs.com/package/ox/v/0.16.9) | 0.16.9 | MIT | [Source / homepage](https://github.com/wevm/ox) |
 | [ox](https://www.npmjs.com/package/ox/v/0.6.7) | 0.6.7 | MIT | [Source / homepage](https://github.com/wevm/ox) |
 | [ox](https://www.npmjs.com/package/ox/v/0.6.9) | 0.6.9 | MIT | [Source / homepage](https://github.com/wevm/ox) |
 | [ox](https://www.npmjs.com/package/ox/v/0.9.17) | 0.9.17 | MIT | [Source / homepage](https://github.com/wevm/ox) |

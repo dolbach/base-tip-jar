@@ -6,6 +6,7 @@ import {
 import { getAccount, writeContract } from "wagmi/actions";
 import { BaseError, ContractFunctionRevertedError, erc20Abi, formatUnits, zeroAddress, type Hash } from "viem";
 import { tipJarAbi } from "./abi";
+import { DATA_SUFFIX } from "./attribution";
 import {
   chain, configError, explorer, isMainnet, networkName, tipJarAddress,
   usdcAddress, wagmiConfig,
@@ -251,6 +252,7 @@ export default function App() {
           ensureWallet();
           setFeedback({ kind: "progress", text: "Step 1 of 2: Approve exactly this amount of USDC in your wallet." });
           approval = await writeContract(wagmiConfig, {
+            dataSuffix: DATA_SUFFIX,
             address: usdcAddress, abi: erc20Abi, functionName: "approve",
             args: [tipJarAddress, value], chainId: chain.id, account: sender,
           });
@@ -271,6 +273,7 @@ export default function App() {
           approval,
         });
         transaction = await writeContract(wagmiConfig, {
+          dataSuffix: DATA_SUFFIX,
           address: tipJarAddress, abi: tipJarAbi, functionName: "tipUSDC",
           args: [value, note], chainId: chain.id, account: sender,
         });
@@ -282,6 +285,7 @@ export default function App() {
         ensureWallet();
         setFeedback({ kind: "progress", text: "Confirm the ETH tip in your wallet." });
         transaction = await writeContract(wagmiConfig, {
+          dataSuffix: DATA_SUFFIX,
           address: tipJarAddress, abi: tipJarAbi, functionName: "tipETH",
           args: [note], value, chainId: chain.id, account: sender,
         });
