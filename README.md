@@ -8,7 +8,7 @@ A single-page tip jar on the **Base Sepolia** test network. Visitors connect a w
 
 | | |
 | --- | --- |
-| Website | [shiny-snickerdoodle-0a833a.netlify.app](https://shiny-snickerdoodle-0a833a.netlify.app) |
+| Website | [shadab-tip-jar.netlify.app](https://shadab-tip-jar.netlify.app) |
 | Hosting | Netlify |
 | Network | Base Sepolia (chain ID 84532) |
 | TipJar contract | [0x2ACe634E14c016ef40D70880467A6BE94F26e0c4](https://sepolia.basescan.org/address/0x2ACe634E14c016ef40D70880467A6BE94F26e0c4) |

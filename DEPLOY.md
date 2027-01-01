@@ -41,7 +41,7 @@ This new address is different from the USDC address you pasted in step 2. You ca
 
 ## 4. Publish the website
 
-The live website for this project is hosted on **Netlify**: [shiny-snickerdoodle-0a833a.netlify.app](https://shiny-snickerdoodle-0a833a.netlify.app). Vercel is described below as an alternative.
+The live website for this project is hosted on **Netlify**: [shadab-tip-jar.netlify.app](https://shadab-tip-jar.netlify.app). Vercel is described below as an alternative.
 
 ### Netlify (used by this project)
 
